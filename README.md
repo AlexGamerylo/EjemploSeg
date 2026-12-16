@@ -1,6 +1,10 @@
 # EjemploSeg
 
-**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
+Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+- [Jeremy Llerena](https://github.com/AlexGamerylo)
 
 ## Capturas / Demo
 
@@ -36,14 +40,14 @@ php artisan serve
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 5 |
-| Issues/PRs fusionados | 2/2 |
+| Commits totales | 7 |
+| Issues/PRs fusionados | 1/1 issues · 3/3 PRs |
 | Cobertura de pruebas | 0 % |
-| Última actualización | 2026-12-10 |
+| Última actualización | 2026-12-16 |
 
-## Reflexión y Aprendizajes
+## Retrospectiva y Aprendizajes
 
-- Habilidades desarrolladas: estructurar una app web con el patrón MVC, rutas protegidas y migraciones.
-- Qué funcionó bien: usar `Route::resource` y un layout común para todas las vistas internas.
-- Qué se podría mejorar: faltan las acciones de editar y eliminar personas e intereses, y pruebas automáticas.
-- Conceptos clave aplicados de la materia: lenguaje interpretado (PHP), framework web, ORM Eloquent y relaciones entre modelos.
+- **Habilidades desarrolladas:** estructurar una app web con el patrón MVC, rutas protegidas y migraciones.
+- **Qué funcionó bien:** usar `Route::resource` y un layout común para todas las vistas internas.
+- **Qué se podría mejorar:** faltan las acciones de editar y eliminar personas e intereses, y pruebas automáticas.
+- **Conceptos técnicos clave aplicados:** lenguaje interpretado (PHP), framework web, ORM Eloquent y relaciones entre modelos.
