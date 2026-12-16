@@ -10,6 +10,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// Todo lo de adentro exige haber iniciado sesión
 Route::middleware(['auth'])->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])
         ->name('dashboard');

@@ -8,7 +8,7 @@ use Illuminate\Database\Seeder;
 class PersonaSeeder extends Seeder
 {
     /**
-     * Run the database seeds.
+     * Llena la tabla con datos iniciales.
      */
     public function run(): void
     {

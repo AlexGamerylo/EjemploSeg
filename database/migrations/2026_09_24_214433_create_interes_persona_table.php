@@ -11,6 +11,7 @@ return new class extends Migration
         Schema::create('interes_persona', function (Blueprint $table) {
             $table->id();
             $table->foreignId('persona_id')->constrained()->onDelete('cascade');
+            // Se indica la tabla porque Laravel deduciría "interes" a partir de interes_id
             $table->foreignId('interes_id')->constrained('intereses')->onDelete('cascade');
             $table->timestamps();
         });

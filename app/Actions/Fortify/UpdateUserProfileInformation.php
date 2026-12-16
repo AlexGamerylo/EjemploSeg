@@ -12,7 +12,7 @@ use Laravel\Fortify\Contracts\UpdatesUserProfileInformation;
 class UpdateUserProfileInformation implements UpdatesUserProfileInformation
 {
     /**
-     * Validate and update the given user's profile information.
+     * Valida y actualiza el perfil del usuario.
      *
      * @param  array<string, string>  $input
      *
@@ -44,7 +44,7 @@ class UpdateUserProfileInformation implements UpdatesUserProfileInformation
     }
 
     /**
-     * Update the given verified user's profile information.
+     * Actualiza el perfil de un usuario verificado y le pide verificar el correo nuevo.
      *
      * @param  array<string, string>  $input
      */

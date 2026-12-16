@@ -8,7 +8,7 @@ use Illuminate\Validation\Rules\Password;
 trait PasswordValidationRules
 {
     /**
-     * Get the validation rules used to validate passwords.
+     * Reglas de validación de las contraseñas.
      *
      * @return array<int, Rule|array<mixed>|string>
      */
