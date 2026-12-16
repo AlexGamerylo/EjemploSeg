@@ -13,7 +13,7 @@ class UpdateUserPassword implements UpdatesUserPasswords
     use PasswordValidationRules;
 
     /**
-     * Validate and update the user's password.
+     * Valida y actualiza la contraseña del usuario.
      *
      * @param  array<string, string>  $input
      *
